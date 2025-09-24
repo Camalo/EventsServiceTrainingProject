@@ -1,0 +1,15 @@
+{
+    "name": "kamalo/events.service",
+    "autoload": {
+        "psr-4": {
+            "Kamalo\\EventsService\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Алсу Камалова",
+            "email": "camalovalsu@outlook.com"
+        }
+    ],
+    "require": {}
+}

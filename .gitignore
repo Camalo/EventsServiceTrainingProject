@@ -1,0 +1,14 @@
+# Файлы docker
+docker-compose.yaml
+
+
+# Файлы Composer
+composer.lock
+vendor
+
+# Файлы, генерируемые приложением
+src/Reports
+
+# конфигурационные файлы
+src/config.php
+.env
